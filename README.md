@@ -4,7 +4,7 @@
 
 ### Embedded Systems & Hardware Enthusiast
 
-[![YouTube Channel](https://custom-icon-badges.demolab.com/youtube/channel/UC?style=for-the-badge&logo=youtube&logoColor=red&label=Subscribe%20to%20McKey&color=ff00)](https://www.youtube.com/@McKey_YT)
+[![YouTube Channel](https://custom-icon-badges.demolab.com/youtube/channel/UCoI9noCyS4LJTtZydsk0_rQ?style=for-the-badge&logo=youtube&logoColor=red&label=Subscribe%20to%20McKey&color=ff00)](https://www.youtube.com/@McKey_YT)
 [![Location](https://img.shields.io/badge/Location-Russia-E34F26?style=for-the-badge&logo=location-dot)]()
 [![Stars](https://img.shields.io/github/stars/AlksSAV?style=for-the-badge&logo=github&color=gold)](https://github.com/AlksSAV)
 
