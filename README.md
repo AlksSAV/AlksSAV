@@ -19,19 +19,6 @@
 
 ---
 
-## 🏆 Top Repositories
-
-| Repository | Stars | Description |
-|---|---|---|
-| [Remote-control-for-Hoverboard](https://github.com/AlksSAV/Remote-control-for-Hoverboard-) | ⭐ 22 | ESP-NOW radio control for hoverboards |
-| [Sonar-to-i2c-NMEA](https://github.com/AlksSAV/Sonar-to-i2c-NMEA-) | ⭐ 6 | Sonar sensors for autopilots |
-| [RC-Boat-Speed-Log](https://github.com/AlksSAV/RC-Boat-Speed-Log) | ⭐ 4 | NMEA water speed sensor for boats |
-| [GNSS-Firmware](https://github.com/AlksSAV/gnss-firmware) | ⭐ 4 | GNSS receiver firmwares |
-| [PWM-to-Stepper-Motor](https://github.com/AlksSAV/PWM-to-Stepper-Motor-) | ⭐ 3 | Stepper motor control via RC |
-| [Esp-Epever-Controller](https://github.com/AlksSAV/Esp-Epever-Controller) | ⭐ 3 | Solar charge controller via RS485 |
-
----
-
 ## 🎯 What I Do
 
 - **🚁 RC & Drones** — Autopilot systems, ArduPilot, telemetry
@@ -42,11 +29,6 @@
 
 ---
 
-## 📈 GitHub Activity
-
-[![GitHub Activity](https://github-readme-streak-stats.herokuapp.com/?user=AlksSAV&theme=dark&hide_border=true&ring=00897B&fire=00897B&currStreakNum=0897B)](https://github.com/AlksSAV)
-
----
 
 ### 🤝 Let's Connect
 
